@@ -1,0 +1,79 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: rgb(255, 255, 255);
+  color: #222;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 50px 20px;
+}
+
+.card {
+  width: 100%;
+  max-width: 650px;
+  background: white;
+  padding: 30px;
+}
+
+.title {
+  margin: 0 0 20px;
+  text-align: center;
+}
+
+.search-input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #73757a;
+  font-size: 16px;
+  outline: none;
+}
+
+.search-input:focus {
+  border-color: #df982e;
+}
+
+.user-list {
+  margin-top: 20px;
+  display: grid;
+  gap: 12px;
+}
+
+.user-card {
+  color: rgb(201, 196, 196);
+  padding: 15px;
+  border: 1px solid #e1e5ee;
+  background: #080c1b;
+}
+
+.user-name {
+  margin: 0 0 5px;
+  font-weight: 700;
+}
+
+.user-email {
+  color: #666;
+  font-size: 14px;
+}
+
+.message {
+  margin-top: 20px;
+  text-align: center;
+  color: #555;
+}
+
+.error {
+  margin-top: 20px;
+  padding: 12px;
+  color: #9b1c1c;
+  background: #ffe5e5;
+  text-align: center;
+}
